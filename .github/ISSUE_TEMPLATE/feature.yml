@@ -1,0 +1,54 @@
+name: Feature request
+description: Suggest something new, or a change to how something works.
+type: Feature
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One idea per issue, please. Small quality-of-life ideas are welcome.
+
+        Title tip: describe the outcome, for example `a command to view all of your shops`.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see?
+      description: Describe it from a player's point of view. A bare link to a plugin or mod is not enough.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help?
+      description: What is annoying or missing today, and who benefits (new players, builders, shop owners, staff)?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Pets
+        - Player shops and economy
+        - Custom items (safari nets, grappling hooks, boombox and others)
+        - Homes, warps and teleporting
+        - Spawn
+        - Hoppers and redstone
+        - Gigs, ranks and voting
+        - Chat and parties
+        - Nebula
+        - Discord, website or store
+        - Staff tools
+        - Something else
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Does it need to work for Bedrock players too?
+      options:
+        - "Yes"
+        - "No"
+        - Not sure
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Links to a plugin or mod that does something similar, sketches, or alternatives you thought about.

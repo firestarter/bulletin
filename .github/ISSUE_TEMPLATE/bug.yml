@@ -1,0 +1,84 @@
+name: Bug report
+description: Something on the server is broken or you cannot connect.
+type: Bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! This tracker is **public**, so:
+        - Found a dupe, an exploit or a way to crash the server? Do **not** post it here. Open a ticket on [Discord](https://discord.gg/yzj9HrF).
+        - Do not post base coordinates, IP addresses, e-mail addresses or purchase details.
+
+        Title tip: say what is broken, and start with the feature if you know it, for example `pets: riding a dolphin disconnects me`.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe it in words, even if you attach a screenshot or video. What did you expect to happen instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What you did, one step per line. Put commands in backticks, like `/hdb`.
+      placeholder: |
+        1. Tame a dolphin with a lead
+        2. Set its skilltree to Ride
+        3. Right-click it with an empty hand
+  - type: dropdown
+    id: platform
+    attributes:
+      label: How do you play?
+      options:
+        - Java Edition
+        - Bedrock Edition (console, phone, tablet or Windows)
+        - Both
+        - Does not apply (Discord, website, vote or store)
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: Game version, launcher and mods
+      description: Leave empty if you play unmodified on the current version.
+      placeholder: Java 26.3, Prism Launcher, Fabric with Sodium
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Pick the closest match. Staff will correct it if needed.
+      options:
+        - Cannot connect or getting disconnected
+        - Pets
+        - Player shops and economy
+        - Custom items (safari nets, grappling hooks, boombox and others)
+        - Homes, warps and teleporting
+        - Spawn
+        - Hoppers and redstone
+        - Gigs, ranks and voting
+        - Chat and parties
+        - Nebula
+        - Discord, website or store
+        - Staff tools
+        - Something else
+  - type: input
+    id: ign
+    attributes:
+      label: In-game name
+      description: Optional. Lets staff look at your player data or reach you in game.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error text or disconnect report
+      description: Paste the exact chat error or disconnect message. For "Network Protocol Error", click "Open Report Directory" on the disconnect screen and paste the newest disconnect file here. This box is shown as plain text.
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched the [existing issues](https://github.com/firestarter/bulletin/issues?q=is%3Aissue) and did not find this one.
+          required: true
+        - label: This is not a dupe, exploit or crash that other players could abuse.
+          required: true
