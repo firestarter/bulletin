@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Dupe, exploit or server crash
+    url: https://discord.gg/yzj9HrF
+    about: Please do not post these in public. Open a ticket on Discord so it can be fixed before it is abused.
+  - name: Questions, player reports, appeals and store purchases
+    url: https://discord.gg/yzj9HrF
+    about: Staff handle these in Discord tickets, not in this tracker.
+  - name: Player handbook and rules
+    url: https://firestartermc.com/handbook
+    about: How things work on the server.
